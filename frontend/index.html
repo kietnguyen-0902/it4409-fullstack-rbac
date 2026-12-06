@@ -267,7 +267,7 @@
     const setToken = (t) =>
       t ? sessionStorage.setItem(TOKEN_KEY, t) : sessionStorage.removeItem(TOKEN_KEY);
 
-    const api = axios.create({ baseURL: API_BASE, timeout: 10000 });
+    const api = axios.create({ baseURL: API_BASE, timeout: 60000 });
 
     // Request interceptor: tự gắn Bearer token cho MỌI request
     api.interceptors.request.use((config) => {
